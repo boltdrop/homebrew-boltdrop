@@ -5,21 +5,21 @@
 class Boltdrop < Formula
   desc "Transfer photos from any device to your Mac over WiFi — no cables, no cloud."
   homepage "https://boltdrop.github.io"
-  version "0.3.2"
+  version "0.3.3"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/boltdrop/boltdrop.github.io/releases/download/v0.3.2/boltdrop_0.3.2_darwin_amd64.tar.gz"
-      sha256 "c66331ada3e4986ef91e662624eee9a7470109a434306ee33e5e7aeed933087e"
+      url "https://github.com/boltdrop/boltdrop.github.io/releases/download/v0.3.3/boltdrop_0.3.3_darwin_amd64.tar.gz"
+      sha256 "e20c83354c644a044a6320a36e527810179eb245f301fd907e1c23461e9564d5"
 
       define_method(:install) do
         bin.install "boltdrop"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/boltdrop/boltdrop.github.io/releases/download/v0.3.2/boltdrop_0.3.2_darwin_arm64.tar.gz"
-      sha256 "747e9c7c0cf116b0864eab6e34ea976ef3469d7379baccc9744a86294da9fa65"
+      url "https://github.com/boltdrop/boltdrop.github.io/releases/download/v0.3.3/boltdrop_0.3.3_darwin_arm64.tar.gz"
+      sha256 "e74c39a30971342956c743f88303820763a226a288223af2fe78f6f7a2b087c4"
 
       define_method(:install) do
         bin.install "boltdrop"
@@ -29,15 +29,15 @@ class Boltdrop < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/boltdrop/boltdrop.github.io/releases/download/v0.3.2/boltdrop_0.3.2_linux_amd64.tar.gz"
-      sha256 "1ec33a7d6b4069c79f7b34e1e8f0a837e8520f4bc3dd945a71ca70a8916f42ae"
+      url "https://github.com/boltdrop/boltdrop.github.io/releases/download/v0.3.3/boltdrop_0.3.3_linux_amd64.tar.gz"
+      sha256 "168a13fc42d39081210674892d55ea8d6c3d0bdaf637dfcec014883dea45a1bc"
       define_method(:install) do
         bin.install "boltdrop"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/boltdrop/boltdrop.github.io/releases/download/v0.3.2/boltdrop_0.3.2_linux_arm64.tar.gz"
-      sha256 "8b774fd8e1b96a189a9b5c417bef657668156b6992bbe58715a875645a546efb"
+      url "https://github.com/boltdrop/boltdrop.github.io/releases/download/v0.3.3/boltdrop_0.3.3_linux_arm64.tar.gz"
+      sha256 "fc80468a58890eda5491a5f9baf90247f81a7ba24fcdbe43c97575064cf323fe"
       define_method(:install) do
         bin.install "boltdrop"
       end
